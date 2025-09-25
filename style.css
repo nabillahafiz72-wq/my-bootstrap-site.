@@ -1,0 +1,39 @@
+:root{
+    --primary-color: #f2a854;
+    --secondary-color: #d9450b;
+    --text-color: #333;
+    --background-color: #f4f4f4;
+}
+
+
+.bg-primary-color{
+    background-color: var(--primary-color);
+}
+
+.text-secondary-color{
+    color: var(--secondary-color);
+}
+
+
+.copyright-container {
+    background-image: url('gambar-anda.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(100, 149, 237, 0.5);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: relative; 
+}
+.content-wrapper {
+    position: relative; 
+}
+
+.copyright-container {
+    position: absolute; 
+    bottom: 0; 
+    left: 0;
+    width: 100%; 
+    z-index: 1; 
+}
